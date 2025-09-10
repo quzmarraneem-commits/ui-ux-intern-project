@@ -1,0 +1,455 @@
+
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body{
+  height: 400vh;
+  }
+  header{
+    width: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 70px;
+    background-color: #090909;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+  }
+  header .logo img{
+    width: 140px;
+    margin-top: -35px;
+    margin-left: 47px;
+  }
+  header .logo p{
+    position: absolute;
+    color: #fff;
+    margin-top: -83px;
+    font-weight: bold;
+    margin-left: 110px;
+    font-size: 1.2rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  } 
+header .nav ul {
+    position: absolute;
+    right: 80px;
+    display: flex;
+    gap: 70px;
+    top: 27px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+header .nav ul li {
+    list-style: none;
+}
+header .nav ul li a{
+    text-decoration: none;
+    color: rgb(254, 254, 254);
+}
+header .nav ul li a:hover{
+    color: rgb(205, 204, 204);
+}
+.custom-container {
+    width: 100%;
+    height: 700px;
+    background-image: url(alex-kotliarskyi-QBpZGqEMsKg-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+.content h1,button{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 3rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.content h1{
+    width: 1000px;
+    margin-left: 40px;
+}
+.content button{
+    margin-top: 70px;
+    text-transform: uppercase;
+}
+.custom-container span{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    width: 100%;
+    height: 700px;
+}
+.About-us{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(151, 205, 252);
+}
+.About-us h1{
+    position: absolute;
+    left: 50%;
+    margin-top: 20px;
+    transform: translateX(-50%);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+}
+.About-us span{
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    margin-left: -32px;
+    margin-top: 70px;
+    background-color: #fff;
+}
+.About-us .box{
+    width: 800px ;
+    background-color: #fff;
+    height: 150px;
+    margin-top: 120px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 15px;
+    border-top-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+.About-us .box p{
+    font-size: 1.1rem;
+    line-height: 25px;
+    color: grey;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    margin-top: 20px;
+    font-family:'Times New Roman', Times, serif
+}
+.About-us .box1{
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    left: 25%;
+    background-color: #fff;
+    width: 250px;
+    height: 180px;
+    margin-top: 300px;
+    border-top-right-radius: 60px;
+    border-bottom-left-radius: 60px;
+    padding: 15px;
+}
+.About-us .box1 p{
+    color: gray;
+    position: absolute;
+    left: 25%;
+    transform: translateX(-25);
+    font-family:'Times New Roman', Times, serif;
+    font-size: 1.1rem;
+    margin-top: 20px;
+}
+.About-us .box2{
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    left:53%;
+    background-color: #fff;
+    width: 250px;
+    height: 180px;
+    margin-top: 300px;
+    border-top-right-radius: 60px;
+    border-bottom-left-radius: 60px;
+    padding: 15px;
+}
+.About-us .box2 p{
+    color: gray;
+    position: absolute;
+    left: 25%;
+    transform: translateX(-25);
+    font-family:'Times New Roman', Times, serif;
+    font-size: 1.1rem;
+    margin-top: 20px;
+}
+.services{
+    background-color: #1d1d1d;
+    color: #fff;
+    width: 100%;
+    height: 600px;
+}
+.services h1{
+    position: absolute;
+    left: 50%;
+    margin-top: 20px;
+    transform: translateX(-50%);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+}
+.services span{
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    margin-left: -25px;
+    margin-top: 70px;
+    background-color: #5dacfa;
+}
+.services .boxes img{
+    width: 300px;
+}
+.services .boxes{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.services .boxes .box1{
+    background-color: #fff;
+    width: 350px;
+    height: 350px;
+    color: gray;
+    margin-top: 140px;
+    margin-left: 50px;
+}
+.services .boxes .box1 h2{
+    display: flex;
+    justify-content: center;
+}
+.services .boxes .box1 img{
+    width: 100%;
+    cursor: pointer;
+}
+.services .boxes .box1 p{
+    display: flex;
+    justify-content: center;
+}
+.services .boxes .box1 img:hover{
+    transform: translateY(-20px);
+    transition: 0.1s ease-in;
+}
+.services .boxes .box2{
+    background-color: #fff;
+    width: 350px;
+    height: 350px;
+    color: gray;
+    margin-top: 140px;
+    margin-left: 50px;
+}
+.services .boxes .box2 h2{
+    display: flex;
+    justify-content: center;
+}
+.services .boxes .box2 img{
+    width: 100%;
+    cursor: pointer;
+}
+.services .boxes .box2 img:hover{
+    transform: translateY(-20px);
+    transition: 0.1s ease-in;
+}
+.services .boxes .box2 p{
+    margin-left: 30px;
+}
+.services .boxes .box3{
+    background-color: #fff;
+    width: 350px;
+    height: 350px;
+    color: gray;
+    margin-top: 140px;
+    margin-left: 50px;
+}
+.services .boxes .box3 h2{
+    display: flex;
+    justify-content: center;
+}
+.services .boxes .box3 img{
+    width: 100%;
+    cursor: pointer;
+}
+.services .boxes .box3 img:hover{
+    transform: translateY(-20px);
+    transition: 0.1s ease-in;
+}
+.services .boxes .box3 p{
+    margin-left: 30px;
+}
+footer{
+    width: 100%;
+    background-image: url(ales-nesetril-Im7lZjxeLhg-unsplash.jpg);
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+}
+footer form{
+    display: grid;
+    grid-template-rows: repeat(3,1fr);
+    width: 400px;
+    color: #fff;
+    margin-left: 150px;
+    margin-top: 150px;
+    position: absolute;
+    gap: 10px;
+    border: 1px solid white;
+    padding: 50px;
+    box-shadow: 0px 15px 15px rgba(0, 0, 0, 0.4);
+}
+footer form input{
+    outline: none;
+}
+footer  h1{
+    position: absolute;
+    left: 50%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    margin-top: 20px;
+    transform: translateX(-50%);
+    color: #fff;
+}
+footer span{
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 3px;
+    margin-left:-23px;
+    margin-top: 70px;
+    background-color: #5dacfa;
+}
+footer .info{
+    color: #fff;
+    position: absolute;
+    right: 300px;
+    margin-top: 170px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.copyright{
+    display: flex;
+    justify-content: center;
+    height: 70px;
+    align-items: center;
+    font-weight: bold;
+}
+@media screen and (max-width: 600px){
+    header{
+        width: 100vw;
+
+    }
+    header .logo img{
+        width: 100px;
+        margin-top: -15px;
+        margin-left: 10px;
+    }
+    header .logo p{
+        font-size: 0.8rem;
+        margin-top: -58px;
+        margin-left: 53px;
+    }
+    header .nav ul {
+        font-size: 0.6rem;
+        gap: 30px;
+    }
+    .custom-container{
+        width: 100vw;
+    }
+    .custom-container .content h1{
+        font-size: 1.5rem;
+        margin-left: 260px;
+    }
+    .custom-container .content button{
+        font-size: 0.6rem;
+    }
+    .About-us h1{
+        font-size: 1.3rem;
+    }
+    .About-us span{
+        width: 70px;
+        margin-top: 50px;
+        margin-left: -10px;
+    }
+    .About-us .box{
+        width: 500px;
+    }
+    .About-us .box p{
+        font-size: 0.8rem;
+        width: 400px;
+    }
+    .About-us .box1{
+        width: 190px;
+        height: 150px;
+        margin-left: -40px;
+    }
+    .About-us .box1 p{
+        font-size: 0.8rem;
+        width: 160px;
+        margin-left: -20px;
+    }
+    .About-us .box2{
+        width: 190px;
+        height: 150px;
+    }
+    .About-us .box2 p{
+        font-size: 0.8rem;
+        width: 160px;
+        margin-left: -20px;
+    }
+    .services{
+        height: 1500px;
+    }
+    .services h1{
+        font-size: 1.3rem;
+    }
+    .services span{
+        width: 70px;
+        margin-top: 50px;
+        margin-left: -5px;
+    }
+    .services .boxes{
+        display: block;
+        position: absolute;
+        margin-left: 80px;
+        width: 200px;
+        margin-top: -30px;
+    }
+    .services .boxes .box1{
+        margin-bottom: -40px;
+    }
+    .services .boxes .box2{
+        margin-bottom: -40px;
+    }
+    
+    .footer h1{
+        font-size: 1.3rem;
+    }
+    .footer span{
+        width: 70px;
+        margin-top: 50px;
+        margin-left: -10px;
+    }
+    footer form{
+        width: 200px;
+        margin-left: 80px;
+        padding: 10px;
+    }
+    footer form input{
+        width: 150px;
+        height: 20px;
+    }
+    footer form textarea{
+        width: 150px;
+        height: 50px;
+    }
+    .footer .info{
+        font-size: 1rem;
+        right: 50px;
+    }
+}
+@media  screen and (max-width:1024px) {
+    
+
+}
